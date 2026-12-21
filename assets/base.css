@@ -2338,3 +2338,128 @@ details-disclosure > details {
     stroke: CanvasText;
   }
 }
+/* Wine Store — apenas este banner */
+[id$="__image_banner_MxEjH6"] {
+  --hf-font: "EB Garamond", Georgia, serif;
+}
+
+[id$="__image_banner_MxEjH6"] .banner {
+  min-height: 390px !important;
+  background:
+    linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.12)),
+    url("https://cdn.shopify.com/s/files/1/0608/9428/1940/t/3/assets/wineclubpage-1650829978302.jpg?v=1650829980")
+    center bottom / cover no-repeat;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__media,
+[id$="__image_banner_MxEjH6"] .banner::before,
+[id$="__image_banner_MxEjH6"] .banner::after,
+[id$="__image_banner_MxEjH6"] .banner__content::before {
+  display: none !important;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__content {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 390px;
+  padding: 0;
+  margin: 0 auto;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__box {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 0 0 50%;
+  width: 50%;
+  max-width: 50%;
+  min-height: 350px;
+  padding: 24px 50px;
+  text-align: left;
+  background: transparent;
+  color: #fff;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__heading {
+  margin: 8px 0 40px;
+  font-family: var(--hf-font);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: normal;
+  color: #fff;
+  opacity: .9;
+  text-shadow: 0 0 5px rgba(0,0,0,.75);
+}
+
+[id$="__image_banner_MxEjH6"] .banner__text {
+  margin: 0 0 46px;
+  font-family: var(--hf-font);
+  font-size: 19.2px;
+  line-height: 1.5;
+  color: #fff;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__text p {
+  margin: 0;
+}
+
+[id$="__image_banner_MxEjH6"] .banner__buttons {
+  margin: 0;
+  justify-content: flex-start;
+}
+
+[id$="__image_banner_MxEjH6"] .button {
+  min-width: 0;
+  min-height: 0;
+  padding: 10px 22px;
+  border: 2px solid #fff;
+  border-radius: 0;
+  background: rgba(255,255,255,.3);
+  color: #fff;
+  font-family: var(--hf-font);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: normal;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+[id$="__image_banner_MxEjH6"] .button::before,
+[id$="__image_banner_MxEjH6"] .button::after {
+  display: none;
+}
+
+@media (max-width: 749px) {
+  [id$="__image_banner_MxEjH6"] .banner {
+    background-position: center, 35% bottom;
+  }
+
+  [id$="__image_banner_MxEjH6"] .banner__content {
+    background: rgba(0,0,0,.35);
+  }
+
+  [id$="__image_banner_MxEjH6"] .banner__box {
+    flex-basis: 100%;
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    padding: 35px 24px;
+  }
+
+  [id$="__image_banner_MxEjH6"] .banner__heading {
+    font-size: 44px;
+    margin-bottom: 28px;
+  }
+
+  [id$="__image_banner_MxEjH6"] .banner__text {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+}
