@@ -11,7 +11,24 @@
   "sections": {
     "pf-e06c0c66": {
       "type": "pf-e06c0c66",
-      "settings": {}
+      "settings": {
+        "pf_a55bb015_value": "<span style=\"color: rgb(255, 255, 255);\">Wine Store</span>",
+        "pf_150bf2bb_value": "Become a member of our Wine Club &amp; save 20%!",
+        "pf_00c72283_value": "International Stores",
+        "pf_5076e838_value": "Hong Kong Store",
+        "pf_c2285d0b_value": "Add to Cart",
+        "pf_49346398_value": "Add to Cart",
+        "pf_a3ac2820_value": "Add to Cart",
+        "pf_4f7025e7_value": "Add to Cart",
+        "pf_28896456_value": "MIXED PACKS",
+        "pf_9427a22b_value": "Add to Cart",
+        "pf_f36c71a6_value": "Learn More",
+        "pf_095d81ca_value": "FORTIFIED",
+        "pf_8381c250_value": "UK Store",
+        "pf_519df38a_value": "WHITE",
+        "pf_66edcafa_value": "ROSÉ",
+        "pf_d09b211e_value": "RED"
+      }
     }
   },
   "order": [
